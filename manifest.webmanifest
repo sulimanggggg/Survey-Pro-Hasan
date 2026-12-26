@@ -1,0 +1,10 @@
+{
+  "name": "Survey Pro Hasan - المسّاح المحترف",
+  "short_name": "Survey Pro Hasan",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f8f6",
+  "theme_color": "#123b32"
+}
